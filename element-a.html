@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Element A · Ted Yuan EDD Portfolio</title>
+  <meta name="description" content="Element A: problem definition for overhead obstacle-warning glasses for blind and legally blind pedestrians.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html">Ted Yuan <span>· EDD Portfolio</span></a>
+      <ul>
+        <li><a class="link" href="index.html">Home</a></li>
+        <li><a class="link" href="element-a.html" aria-current="page">Element A</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="wrap page-head">
+    <p class="eyebrow">Element A · Problem Definition</p>
+    <h1>Warning before the branch, not after</h1>
+    <p class="lede">Overhead obstacle-warning glasses for blind and legally blind pedestrians. Team: Ranjan, Yuan, Algundi.</p>
+  </header>
+
+  <div class="wrap layout">
+    <aside class="toc" aria-label="On this page">
+      <p>On this page</p>
+      <ol>
+        <li><a href="#problem">Problem statement</a></li>
+        <li><a href="#justification">Justification</a></li>
+        <li><a href="#existing">Products &amp; patents</a></li>
+        <li><a href="#market">Knowledge of the market</a></li>
+        <li><a href="#survey">Survey findings</a></li>
+        <li><a href="#next">Further research</a></li>
+        <li><a href="#conclusion">Conclusion</a></li>
+        <li><a href="#references">References</a></li>
+      </ol>
+    </aside>
+
+    <article>
+      <div class="doc-link">
+        <p>Full written Element A with figures and footnotes</p>
+        <a class="btn" href="element-a.pdf">Open PDF</a>
+      </div>
+
+      <!-- I. Problem statement -->
+      <section id="problem">
+        <h2><span class="num">I</span>Problem statement</h2>
+        <div class="callout">
+          Blind and legally blind U.S. pedestrians who use a cane or guide dog collide with obstacles between
+          waist and head height (branches, signs, open cabinets) that a ground-level cane sweep misses. In a survey
+          of 300 mostly U.S. adults, 13% reported head-level collisions at least monthly, and 23% of reported
+          accidents caused medical consequences. These pedestrians need warning of such obstacles at least ~2&nbsp;m
+          (about 1.5&nbsp;s at walking speed) before contact, indoors and outdoors.
+        </div>
+        <div class="stats">
+          <div class="stat"><b>13%</b><span>reported head-level collisions at least monthly (n = 300)</span></div>
+          <div class="stat"><b>23%</b><span>of reported head-level accidents had medical consequences</span></div>
+          <div class="stat"><b>~2 m</b><span>minimum warning distance, about 1.5 s at walking speed</span></div>
+        </div>
+      </section>
+
+      <!-- II. Justification -->
+      <section id="justification">
+        <h2><span class="num">II</span>Justification</h2>
+        <p>
+          A cane may pass beneath a hanging branch, leaving the person's upper body exposed. Projecting signs, open
+          cabinets, and shelf edges create similar hazards. A missed obstacle can cause injury and reduce a person's
+          willingness to travel independently.
+        </p>
+        <p>
+          Manduchi and Kurniawan's 2009 survey included 307 adults, 289 of whom lived in the United States. Of the full
+          sample, 300 answered the head-collision question. Medical consequences occurred in 23% of reported head-level
+          accidents. Within that subset, 60% required professional medical assistance. Walking habits changed after 43%
+          of accidents, and confidence in independent travel was affected in 26%. These results describe a voluntary
+          sample, not the current rate for all blind pedestrians.<sup><a href="#fn1" id="r1">1</a></sup>
+        </p>
+        <p>
+          RNIB's 2025 report on pedestrian travel in the United Kingdom describes injuries involving overhanging
+          greenery and temporary obstructions. It also links these experiences to changes in confidence. The report
+          provides recent context, but it does not establish U.S. collision rates.<sup><a href="#fn2" id="r2">2</a></sup>
+        </p>
+        <p>
+          The wearer's needs should guide the design of an additional warning device. Alerts must arrive early enough to
+          allow a response and remain clear while walking. Comfort also matters because an irritating device may go
+          unused. Orientation and mobility specialists can evaluate how the device fits existing travel skills. Family
+          members and funders may assist with a purchase, but the wearer should judge its usefulness.
+        </p>
+
+        <h3 id="existing">Existing products and patents</h3>
+        <p>
+          Existing products address some obstacles above ground level and provide useful comparisons, so a new device
+          needs a clear advantage. This project investigates whether glasses can provide timely warnings while remaining
+          comfortable and compatible with the wearer's usual mobility aid.
+        </p>
+        <div class="table-scroll">
+          <table class="compare">
+            <thead>
+              <tr><th>Solution</th><th>How it works</th><th>Limitation / takeaway for us</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>White cane &amp; guide dog</b></td>
+                <td>Primary mobility aids; the cane sweeps at ground level.</td>
+                <td>Manduchi &amp; Kurniawan found no significant difference in head-accident frequency between cane and dog-guide users. An added device should be judged by the protection it adds alongside the usual aid.</td>
+              </tr>
+              <tr>
+                <td><b>WeWALK Smart Cane 2</b></td>
+                <td>Sensor in the cane handle; alerts by vibration or sound.</td>
+                <td>Sensing direction depends on how the cane is held. Glasses would be independent of cane position, but turning the head could create a different blind spot.</td>
+              </tr>
+              <tr>
+                <td><b>NOA by biped.ai</b></td>
+                <td>Shoulder-worn depth + infrared cameras; 0.3–10 m range, 170° horizontal, 90° vertical coverage.</td>
+                <td>The closest wearable competitor. Our glasses would need a benefit that matters to users, such as improved comfort for a particular activity.</td>
+              </tr>
+              <tr>
+                <td><b>Camera glasses</b></td>
+                <td>Read text or describe scenes.</td>
+                <td>RNIB separates information tools from mobility aids. A warning device must detect a hazard in time, even if it cannot name the object.</td>
+              </tr>
+              <tr>
+                <td><b>Bai et al. research glasses (2017, 2019)</b></td>
+                <td>Depth sensing + ultrasound; later added motion sensing and object categories.</td>
+                <td>Tested with 20 visually impaired participants in an office. Shows feasibility, but not outdoor performance.<sup><a href="#fn3" id="r3">3</a></sup></td>
+              </tr>
+              <tr>
+                <td><b>Patents WO1997001320A1, CN105342817A</b></td>
+                <td>Ultrasonic spectacles with vibration feedback (1997); glasses with up- and down-facing ultrasonic sensors (2016).</td>
+                <td>Obstacle-detecting glasses are an existing idea. Element B will compare specific design choices and patent claims.<sup><a href="#fn4" id="r4">4</a></sup></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- III. Market -->
+      <section id="market">
+        <h2><span class="num">III</span>Knowledge of the market</h2>
+        <h3>Users, buyers, and market size</h3>
+        <p>
+          The initial target users are U.S. adults who are blind or legally blind, use a cane or guide dog, and want
+          additional warning about upper-body obstacles. Relevant trips include walking to school, work, stores, or
+          transit stops. Glasses may suit some users, while others may prefer a chest clip, a cane attachment, or no
+          additional device.
+        </p>
+        <div class="stats">
+          <div class="stat"><b>7.15M</b><span>U.S. people with best-corrected visual acuity loss (CDC, 2024 est.)</span></div>
+          <div class="stat"><b>0.71M</b><span>with acuity-defined blindness (20/200 or worse)<sup><a href="#fn5" id="r5">5</a></sup></span></div>
+          <div class="stat"><b>≪</b><span>The real customer group is much smaller: not a sales forecast</span></div>
+        </div>
+        <p>
+          These figures show that vision loss affects a sizable population, but they are not a count of potential buyers.
+          Potential users need a relevant travel need, a comfortable fit, and a benefit that justifies the cost. A more
+          useful estimate would identify people reachable through local organizations and determine how many want to try
+          the concept.
+        </p>
+        <p>
+          The user and buyer may be the same person. In other cases, a family member or organization may help pay.
+          Employers and benefit programs are possible funding routes, but eligibility and purchasing agreements have not
+          been established. Second Sense in the Chicago area provides individualized assistive-technology training and is
+          a potential contact for advice and for sharing a research invitation. No partnership has been established.<sup><a href="#fn6" id="r6">6</a></sup>
+        </p>
+
+        <h3>Competition and our place in the market</h3>
+        <p>
+          WeWALK and NOA are the main direct comparisons. Relevant measures include obstacle-detection reliability,
+          warning time, unnecessary alerts, and comfort during use.
+        </p>
+        <p>
+          Reliable detection is a major barrier to entering this market. A demonstration using a large wall does not
+          establish performance around thin branches, angled surfaces, or different materials and lighting. The device
+          must also balance frame weight, battery life, and accessible controls, and work with prescription eyewear and
+          hearing devices. Clear test results and an explanation of detection limits are essential for earning users'
+          trust.
+        </p>
+      </section>
+
+      <!-- Survey -->
+      <section id="survey">
+        <h2><span class="num">●</span>Survey findings</h2>
+        <p>
+          Our survey received <b>38 responses</b>: 23 from people with low vision, 3 from people who are blind (coded
+          under "Other"), and 12 from family members, friends, or caregivers. It covered travel experiences, current
+          mobility tools, and preferences for an additional warning device.
+        </p>
+
+        <figure class="chart">
+          <p class="q">How often do you experience a collision or near-miss with an obstacle above waist height?</p>
+          <p class="n">38 responses</p>
+          <div class="bars">
+            <div class="row hi"><span class="label">Daily</span><div class="track"><div class="fill" style="width:10.5%"></div></div><span class="val">4 · 10.5%</span></div>
+            <div class="row hi"><span class="label">Weekly</span><div class="track"><div class="fill" style="width:26.3%"></div></div><span class="val">10 · 26.3%</span></div>
+            <div class="row hi"><span class="label">Monthly</span><div class="track"><div class="fill" style="width:28.9%"></div></div><span class="val">11 · 28.9%</span></div>
+            <div class="row"><span class="label">A few times a year</span><div class="track"><div class="fill" style="width:26.3%"></div></div><span class="val">10 · 26.3%</span></div>
+            <div class="row"><span class="label">Never</span><div class="track"><div class="fill" style="width:7.9%"></div></div><span class="val">3 · 7.9%</span></div>
+          </div>
+          <figcaption>Figure 1. 25 of 38 (65.8%) reported monthly or more frequent encounters. The question combines collisions and near misses, so this is not an injury rate.</figcaption>
+        </figure>
+
+        <figure class="chart">
+          <p class="q">How effective is your current primary mobility tool at detecting obstacles at or above chest level before contact?</p>
+          <p class="n">38 responses</p>
+          <div class="bars">
+            <div class="row hi"><span class="label">Not effective</span><div class="track"><div class="fill" style="width:36.8%"></div></div><span class="val">14 · 36.8%</span></div>
+            <div class="row hi"><span class="label">Slightly effective</span><div class="track"><div class="fill" style="width:39.5%"></div></div><span class="val">15 · 39.5%</span></div>
+            <div class="row"><span class="label">Moderately effective</span><div class="track"><div class="fill" style="width:21.1%"></div></div><span class="val">8 · 21.1%</span></div>
+            <div class="row"><span class="label">Extremely effective</span><div class="track"><div class="fill" style="width:2.6%"></div></div><span class="val">1 · 2.6%</span></div>
+          </div>
+          <figcaption>Figure 2. 29 of 38 (76.3%) rated their current tool not or only slightly effective for chest-level obstacles. These are reported ratings, not measured accuracy.</figcaption>
+        </figure>
+
+        <figure class="chart">
+          <p class="q">If a secondary device detected head- and chest-level hazards, which form would you prefer?</p>
+          <p class="n">38 responses</p>
+          <div class="bars">
+            <div class="row hi"><span class="label">Glasses / eyewear clip</span><div class="track"><div class="fill" style="width:44.7%"></div></div><span class="val">17 · 44.7%</span></div>
+            <div class="row"><span class="label">Chest or torso wearable</span><div class="track"><div class="fill" style="width:23.7%"></div></div><span class="val">9 · 23.7%</span></div>
+            <div class="row"><span class="label">Cane handle attachment</span><div class="track"><div class="fill" style="width:18.4%"></div></div><span class="val">7 · 18.4%</span></div>
+            <div class="row"><span class="label">Wristband / watchband</span><div class="track"><div class="fill" style="width:10.5%"></div></div><span class="val">4 · 10.5%</span></div>
+            <div class="row"><span class="label">No response</span><div class="track"><div class="fill" style="width:2.6%"></div></div><span class="val">1 · 2.6%</span></div>
+          </div>
+          <figcaption>Figure 3. Glasses were the most-selected form, though not a majority, so fit and comfort should be compared across forms before choosing a design.</figcaption>
+        </figure>
+
+        <figure class="chart">
+          <p class="q">What type of feedback would you prefer when an overhead hazard is detected? (Check all that apply)</p>
+          <p class="n">38 responses · multiple selections allowed, so percentages exceed 100%</p>
+          <div class="bars">
+            <div class="row hi"><span class="label">Directional vibration</span><div class="track"><div class="fill" style="width:71.1%"></div></div><span class="val">27 · 71.1%</span></div>
+            <div class="row hi"><span class="label">Vibration + audio</span><div class="track"><div class="fill" style="width:60.5%"></div></div><span class="val">23 · 60.5%</span></div>
+            <div class="row"><span class="label">Open-ear audio alerts</span><div class="track"><div class="fill" style="width:47.4%"></div></div><span class="val">18 · 47.4%</span></div>
+            <div class="row"><span class="label">Spoken notifications</span><div class="track"><div class="fill" style="width:26.3%"></div></div><span class="val">10 · 26.3%</span></div>
+            <div class="row"><span class="label">Other</span><div class="track"><div class="fill" style="width:5.3%"></div></div><span class="val">2 · 5.3%</span></div>
+          </div>
+          <figcaption>Figure 4. Directional vibration and vibration-plus-audio both merit testing. Preferences do not show which alert is easiest to notice while walking.</figcaption>
+        </figure>
+
+        <p>
+          These results describe a small sample, not U.S. blind and low-vision pedestrians as a whole. The totals combine
+          firsthand answers with supporter responses, and the survey does not establish willingness to pay.
+        </p>
+      </section>
+
+      <section id="next">
+        <h2><span class="num">→</span>Further research</h2>
+        <p>
+          Follow-up research should separate firsthand answers from supporter observations and ask about collisions and
+          near misses separately. The confidence scale also needs clear endpoint labels. A review by 5–8 potential users
+          and 1–2 orientation and mobility professionals could improve the questions before broader distribution, with a
+          goal of reaching 200–300 relevant respondents.
+        </p>
+        <p>
+          Later testing should measure the share of obstacles detected, warning time before predicted contact, and
+          unnecessary alerts per minute, separated by obstacle height, material, size, and head direction. Practical
+          measures include frame weight, wear time, fit complaints, and user ratings after a defined task. Testing should
+          also check interference with cane or guide-dog use and the response to low battery or a covered sensor.
+        </p>
+      </section>
+
+      <section id="conclusion">
+        <h2><span class="num">IV</span>Conclusion</h2>
+        <p>
+          A missed upper-body obstacle can cause injury and change travel habits. Published research supports the need
+          for better warnings, while existing products and patents provide a starting point for development. The next
+          stage should determine whether glasses can deliver timely alerts comfortably and without distraction. Feedback
+          from intended wearers and controlled testing should guide the choice of device form.
+        </p>
+      </section>
+
+      <section class="footnotes" aria-label="Footnotes">
+        <ol>
+          <li id="fn1">Manduchi and Kurniawan (2010), pp. 2, 4–6. The sample leaned toward younger, experienced travelers and included a relatively high share of guide-dog users. <a href="#r1">↩</a></li>
+          <li id="fn2">RNIB (2025), <i>In my way</i>, section 8, Injury. <a href="#r2">↩</a></li>
+          <li id="fn3">Bai et al. (2017, 2019), arXiv versions. Product specifications come from manufacturer documentation and should not be treated as independent test results. <a href="#r3">↩</a></li>
+          <li id="fn4">WO1997001320A1 and CN105342817A, abstracts and descriptions. A published patent documents an invention; it does not prove its performance or establish clearance for a new product. <a href="#r4">↩</a></li>
+          <li id="fn5">CDC (2026), VEHSS modeled estimates. The model defines blindness as acuity of 20/200 or worse in the better-seeing eye and does not include visual-field or contrast-sensitivity loss. <a href="#r5">↩</a></li>
+          <li id="fn6">Second Sense (n.d.), Technology solutions and training. This report does not claim a partnership or completed recruitment. <a href="#r6">↩</a></li>
+        </ol>
+      </section>
+
+      <section id="references" style="margin-top:48px">
+        <h2>References</h2>
+        <ul class="refs">
+          <li>Bai, J., Lian, S., Liu, Z., Wang, K., &amp; Liu, D. (2017). <i>Smart guiding glasses for visually impaired people in indoor environment</i> [Preprint]. arXiv. <a href="https://doi.org/10.48550/arXiv.1709.09359">https://doi.org/10.48550/arXiv.1709.09359</a></li>
+          <li>Bai, J., Liu, Z., Lin, Y., Li, Y., Lian, S., &amp; Liu, D. (2019). <i>Wearable travel aid for environment perception and navigation of visually impaired people</i> [Preprint]. arXiv. <a href="https://doi.org/10.48550/arXiv.1904.13037">https://doi.org/10.48550/arXiv.1904.13037</a></li>
+          <li>biped.ai. (2024). <i>NOA user manual</i> (Version 2024.7). <a href="https://www.biped.ai/en/user-manual/">https://www.biped.ai/en/user-manual/</a></li>
+          <li>Centers for Disease Control and Prevention. (2026). <i>VEHSS modeled estimates: Vision loss and blindness</i>. Vision and Eye Health Surveillance System. <a href="https://www.cdc.gov/vision-health-data/prevalence-estimates/vision-loss-prevalence.html">https://www.cdc.gov/vision-health-data/prevalence-estimates/vision-loss-prevalence.html</a></li>
+          <li>Manduchi, R., &amp; Kurniawan, S. (2010). <i>Watch your head, mind your step: Mobility-related accidents experienced by people with visual impairment</i> (UCSC-SOE-10-24). University of California, Santa Cruz. <a href="https://tr.soe.ucsc.edu/sites/default/files/technical-reports/UCSC-SOE-10-24.pdf">https://tr.soe.ucsc.edu/sites/default/files/technical-reports/UCSC-SOE-10-24.pdf</a></li>
+          <li>OBRIRA GmbH. (1997). <i>Ultrasonic spectacles for the blind and visually disabled</i> (WO1997001320A1). World Intellectual Property Organization. Google Patents. <a href="https://patents.google.com/patent/WO1997001320A1/en">https://patents.google.com/patent/WO1997001320A1/en</a></li>
+          <li>Royal National Institute of Blind People. (2025). <i>In my way: Navigating pedestrian journeys with sight loss</i>. <a href="https://media.rnib.org.uk/documents/In_My_Way_-_Navigating_pedestrian_journeys_with_sight_loss_2025_PDF.pdf">https://media.rnib.org.uk/documents/In_My_Way_-_Navigating_pedestrian_journeys_with_sight_loss_2025_PDF.pdf</a></li>
+          <li>Royal National Institute of Blind People. (n.d.). <i>Wearable tech</i>. <a href="https://www.rnib.org.uk/living-with-sight-loss/assistive-aids-and-technology/wearable-technology-smart-glasses-and-head-mounted-cameras/">https://www.rnib.org.uk/living-with-sight-loss/assistive-aids-and-technology/wearable-technology-smart-glasses-and-head-mounted-cameras/</a></li>
+          <li>Second Sense. (n.d.). <i>Technology solutions and training</i>. <a href="https://www.second-sense.org/programs/live-with-vision-loss/technology/">https://www.second-sense.org/programs/live-with-vision-loss/technology/</a></li>
+          <li>Shanghai Kanglong Baokang Rehabilitation Equipment Science &amp; Technology Co., Ltd. (2016). <i>Obstacle-avoidance glasses for blind people</i> (CN105342817A). China National Intellectual Property Administration. Google Patents. <a href="https://patents.google.com/patent/CN105342817A/en">https://patents.google.com/patent/CN105342817A/en</a></li>
+          <li>WeWALK. (n.d.). <i>WeWALK Smart Cane 2 user's manual</i>. <a href="https://support.wewalk.io/en/article/wewalk-smart-cane-2-users-manual/">https://support.wewalk.io/en/article/wewalk-smart-cane-2-users-manual/</a></li>
+        </ul>
+      </section>
+    </article>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <span>Ted Yuan · Neuqua Valley High School</span>
+      <a href="index.html">← Back to home</a>
+    </div>
+  </footer>
+</body>
+</html>
