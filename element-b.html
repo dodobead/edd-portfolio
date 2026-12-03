@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Element B · Ted Yuan</title>
+  <meta name="description" content="Element B: identification and analysis of prior solutions. Five patents and five products that warn blind pedestrians about upper-body obstacles.">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html">Ted Yuan</a>
+      <ul>
+        <li><a class="link" href="index.html">About</a></li>
+        <li><a class="link" href="element-a.html">Element A</a></li>
+        <li><a class="link" href="element-b.html" aria-current="page">Element B</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="subnav">
+    <div class="wrap">
+      <span class="title">Element B</span>
+      <ul>
+        <li><a href="#paper">Paper</a></li>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#patents">Patents</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#comparison">Comparison</a></li>
+        <li><a href="#implications">Implications</a></li>
+        <li><a href="#experts">Experts</a></li>
+        <li><a href="#conclusion">Conclusion</a></li>
+        <li><a href="#references">References</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="el-hero">
+      <div class="wrap">
+        <p class="eyebrow reveal">Element B · Prior Solutions</p>
+        <h1 class="display reveal">Warning glasses<br>already exist.</h1>
+        <p class="sub reveal">Team Ranjan, Yuan, Algundgi</p>
+      </div>
+    </section>
+
+    <!-- Full paper viewer -->
+    <section id="paper" style="padding-bottom:100px">
+      <div class="wrap">
+        <div class="pdf-frame reveal" style="margin-top:0">
+          <iframe src="element-b.pdf#navpanes=0&amp;view=FitH" title="Element B paper (PDF)"></iframe>
+        </div>
+        <div class="cta-row reveal">
+          <a href="element-b.pdf" target="_blank" rel="noopener">Open in new tab</a>
+          <a href="element-b.pdf" download>Download PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview -->
+    <section class="section alt" id="overview">
+      <div class="wrap">
+        <div class="narrow" style="padding:0">
+          <p class="eyebrow reveal">Introduction</p>
+          <p class="statement reveal">
+            We looked for anything already made to warn people about waist-to-head-height hazards, to see what works,
+            what doesn't, and where a glasses-based warning aid could improve on existing designs.
+            <span class="dim">A patent describes an idea. It does not prove the device was built or that it works.</span>
+          </p>
+        </div>
+        <div class="stats">
+          <div class="stat reveal"><b>5</b><span>patents, from 1987 to 2026</span></div>
+          <div class="stat reveal"><b>5</b><span>products: glasses, canes, and handhelds</span></div>
+          <div class="stat reveal"><b>3</b><span>experts consulted on testing, haptics, and measurement</span></div>
+        </div>
+        <div class="narrow" style="padding:0;margin-top:80px">
+          <p class="reveal">
+            We searched Google Patents, manufacturer manuals, store listings, and published research, using terms such
+            as &ldquo;ultrasonic spectacles,&rdquo; &ldquo;obstacle avoidance glasses,&rdquo; &ldquo;blind person guide
+            device,&rdquo; and &ldquo;upper body mobility aid.&rdquo; We read patent claims and drawings, not just
+            abstracts, checked manuals for real operating limits, and used store pages for prices and availability.
+          </p>
+          <p class="reveal" style="color:var(--muted)">
+            Product ranges come from published specifications, not from our own testing. Strengths and weaknesses are
+            our own engineering analysis.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patents -->
+    <section class="section" id="patents">
+      <div class="wrap">
+        <div class="narrow" style="padding:0">
+          <p class="eyebrow reveal">Patent research</p>
+          <h2 class="headline reveal">Five patents, one pattern.</h2>
+          <p class="body-lg reveal">
+            Distance becomes vibration or sound. The open question is coverage, direction, and whether the warning
+            can be trusted.
+          </p>
+        </div>
+        <div class="list-compare">
+          <div class="item reveal">
+            <div class="name">P1. Ultrasonic Spectacles<small>WO1997001320A1 · OBRIRA GmbH · filed 1996</small></div>
+            <div>
+              <p>One ultrasonic transmitter and two receivers locate nearby obstacles. Small vibrators touching the skin signal <b>distance and direction</b>, and the wearer can adjust the distance setting.</p>
+              <p><b>Strengths:</b> separate left and right sensing, and vibration leaves the ears free for traffic.</p>
+              <p><b>Limits:</b> the sensor points wherever the head points. If no echo returns, the vibrators go silent, which could be mistaken for a clear path. The &ldquo;up to 6 m&rdquo; reach is what the patent says, not a tested result.</p>
+              <p><b>Lesson:</b> adding vibration to glasses is not a new idea, and a sensor fault should look different from &ldquo;no obstacle.&rdquo;</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">P2. Obstacle-Avoidance Glasses<small>CN105342817A · Shanghai Kanglong Baokang · filed 2015</small></div>
+            <div>
+              <p>Ultrasonic sensors aimed <b>one upward and one downward</b>. A controller warns by voice or vibration, and a gyroscope signals when the glasses are tilted too far.</p>
+              <p><b>Strengths:</b> two vertical directions cover more than a single forward beam, and the tilt warning accounts for head position changing coverage.</p>
+              <p><b>Limits:</b> more sensors mean more wiring, weight, and possible interference, which are things to test, not failures the patent measured. It gives no tested outdoor collision-prevention rate.</p>
+              <p><b>Lesson:</b> map real chest and head coverage during head turns instead of assuming two sensors cover the whole path.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">P3. Guiding System for the Visually Impaired<small>TW201316980A · Huang, Cheng, Jiao, Chang · filed 2011</small></div>
+            <div>
+              <p>An ultrasonic transmitter and receiver on eyeglasses. A chip plays <b>different warning tones at 2 m and 1 m</b>, with an earphone as one alarm option.</p>
+              <p><b>Strengths:</b> two distance steps give an early warning, then an urgent one, and it targets obstacles above a cane sweep.</p>
+              <p><b>Limits:</b> a few tones may not tell direction, earphones compete with listening to the environment, and head turns can point the beam away from the walking path.</p>
+              <p><b>Lesson:</b> urgency should grow as the obstacle gets closer. A prototype should compare graded alerts against a single alarm and measure response time.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">P4. Blind Person Guide Device<small>US4712003A · Ban and Mitsuta · filed 1987</small></div>
+            <div>
+              <p>Pulses of <b>infrared light</b> measure the reflection, with circuitry that filters out ambient light. A skin-contact vibrator grows stronger and faster as the obstacle gets closer.</p>
+              <p><b>Strengths:</b> distance is delivered through touch, and the ambient-light circuit fixes a real weakness of optical sensors.</p>
+              <p><b>Limits:</b> returned light depends on surface and angle, it shows no full-body coverage or object recognition, and a cane-mounted version depends on where the cane points.</p>
+              <p><b>Lesson:</b> &ldquo;distance becomes vibration&rdquo; is decades old. Our tests should include dark, shiny, and angled targets before we pick a sensor.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">P5. Glasses for People with Significant Visual Disabilities<small>WO2026027941A1 · Lighthouse Tech SA · filed 2025</small></div>
+            <div>
+              <p>Distance sensors, batteries, motion sensing, and controls in the temples, with a <b>replaceable front frame that holds no electronics</b>. Left and right vibration actuators at the temple tips are synchronized, and both buzz for an obstacle in the middle.<sup><a href="#fn1" id="r1">1</a></sup></p>
+              <p><b>Strengths:</b> left, right, and center feedback, adjustable fit, replaceable fronts, and ears stay free.</p>
+              <p><b>Limits:</b> electronics in both arms add fit, charging, and syncing challenges. A motion-triggered pause must be tested so stopping does not hide a hazard. It does not show that it reduces injuries.</p>
+              <p><b>Lesson:</b> this is the closest patent to our concept. Any claim that we are different must point to a specific, tested improvement, not just &ldquo;glasses,&rdquo; &ldquo;distance sensors,&rdquo; or &ldquo;left/right vibration.&rdquo;</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section alt" id="products">
+      <div class="wrap">
+        <div class="narrow" style="padding:0">
+          <p class="eyebrow reveal">Commercial product comparison</p>
+          <h2 class="headline reveal">Glasses, canes, and handhelds.</h2>
+          <p class="body-lg reveal">
+            The five products put the sensor in three places: on glasses, on a cane, or in the hand. All aim to detect
+            obstacles that a normal ground-level cane sweep misses.
+          </p>
+        </div>
+        <div class="list-compare">
+          <div class="item reveal">
+            <div class="name">C1. WeWALK Smart Cane 2<small>Safety Version · US$850.00 · in stock</small></div>
+            <div>
+              <p>A handle sensor warns about <b>head- and chest-level obstacles</b> with vibration and audio. Optional phone navigation works with iOS or Android.<sup><a href="#fn2" id="r2">2</a></sup></p>
+              <p><b>Strengths:</b> ground contact plus extra obstacle alerts in one device, and handle controls mean less phone handling.</p>
+              <p><b>Limits:</b> detection depends on how the handle is aimed and on the obstacle, navigation needs app setup, and the $850 price is for this version only.</p>
+              <p><b>Lesson:</b> a strong comparison for warning performance. Glasses separate sensor direction from cane position but add head-direction and fit problems. Neither form is automatically better.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">C2. SmartCane Device<small>Phoenix Medical Systems · INR 4,675.00</small></div>
+            <div>
+              <p>An ultrasonic attachment detects obstacles <b>above knee height</b> and sends distance-coded vibration through the grip. Published ranges are 1.8 m indoors and 3 m outdoors, with an adjustable sensor angle.<sup><a href="#fn3" id="r3">3</a></sup></p>
+              <p><b>Strengths:</b> adds upper-body sensing to a compatible cane without constant audio, and its overview describes alerts for sensor and vibrator failure.</p>
+              <p><b>Limits:</b> coverage depends on sensor angle and cane position, and it fits specified cane sizes only. The shop title says 110 cm but the description and URL say 120 cm, so the seller needs to confirm.</p>
+              <p><b>Lesson:</b> useful obstacle sensing does not have to be expensive, though this is an Indian-market price. A new design needs a measurable benefit beyond a different enclosure.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">C3. Miniguide<small>GDP Research · US$499.00 · pre-order</small></div>
+            <div>
+              <p>A handheld ultrasonic detector that <b>vibrates faster as an obstacle gets closer</b>. It has an optional earphone socket, weighs 66 g with its battery, and a holster can attach it to a cane.<sup><a href="#fn4" id="r4">4</a></sup></p>
+              <p><b>Strengths:</b> small, can be pointed at a suspected obstacle, works alongside an existing aid, and needs no spoken output.</p>
+              <p><b>Limits:</b> the maker warns it cannot detect drop-offs and that angled or sound-absorbing surfaces are hard for it. It takes up a hand and only covers the direction being pointed.</p>
+              <p><b>Lesson:</b> hands-free glasses should be compared against deliberate pointing, not just against size.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">C4. Ray Ultrasonic Mobility Aid<small>Caretec · EUR 299.00 incl. VAT · in stock</small></div>
+            <div>
+              <p>A handheld ultrasonic detector with a <b>choice of vibration or sound</b>, a light probe, and a trainer&ndash;pupil connection. The retailer lists a 2.85 m normal range and a 1.7 m escape mode.<sup><a href="#fn5" id="r5">5</a></sup></p>
+              <p><b>Strengths:</b> the wearer picks the feedback type, and the training connection lets an instructor check whether an alert is understood.</p>
+              <p><b>Limits:</b> the older manual says 2.5 m normal range, not 2.85 m, and real range depends on how reflective the object is. It must be pointed and interpreted by hand.</p>
+              <p><b>Lesson:</b> training and feedback choice matter, and advertised distance should never become a design guarantee. We report both range values instead of picking the larger.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">C5. iGlasses Ultrasonic Mobility Aid<small>RNIB / AmbuTech · US$99.95 listed · out of stock</small></div>
+            <div>
+              <p>Ultrasonic sensors sit above the lenses. The manual describes <b>vibration warnings within 3 m</b> that become continuous at 0.7 m, with adjustable arms and vibration strength.</p>
+              <p><b>Strengths:</b> hands stay free for a cane or guide dog, and adjustable vibration avoids constant audio. It is the most direct comparison to our idea.</p>
+              <p><b>Limits:</b> the manual calls it only a secondary aid for head and upper-body obstacles, and head direction still changes what it covers. It is out of stock, so this is not an available offer.</p>
+              <p><b>Lesson:</b> the clearest proof that obstacle-warning glasses already reached the market. A new project must improve a specific limitation, such as chest coverage during head turns or warning clarity, and prove it with testing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison -->
+    <section class="section" id="comparison">
+      <div class="narrow">
+        <p class="eyebrow reveal">Similar solution matrix</p>
+        <h2 class="headline reveal">What they share, and where they differ.</h2>
+        <p class="body-lg reveal">
+          The full matrix is in the paper above. Do not compare raw prices across currencies, and do not compare patent
+          claims with tested performance.
+        </p>
+
+        <h3 class="reveal">Similarities</h3>
+        <p class="reveal">Nearly every solution measures distance with ultrasound (or infrared) and warns with vibration. Every solution targets upper-body obstacles. The products work without a phone (WeWALK's navigation is optional) and are meant as a secondary aid next to a cane or guide dog.</p>
+
+        <h3 class="reveal">Differences</h3>
+        <p class="reveal">Glasses keep the hands free, but a head turn changes where the sensor points. Cane-mounted sensors move with the grip and sweep. Handheld sensors allow deliberate scanning but occupy a hand. Only some designs tell direction, report faults, or offer training.</p>
+
+        <h3 class="reveal">Strengths and weaknesses</h3>
+        <p class="reveal">
+          <b>Strengths seen across designs:</b> left/right/center feedback, up and down coverage, graded warnings,
+          light filtering, training, fault alerts, and adjustable vibration.
+        </p>
+        <p class="reveal">
+          <b>Weaknesses:</b> no reviewed design guarantees full chest and head coverage, patents do not show tested
+          results, and the only glasses product reviewed is out of stock. A useful improvement needs measurements, not
+          a feature count.
+        </p>
+      </div>
+    </section>
+
+    <!-- Implications -->
+    <section class="section alt" id="implications">
+      <div class="narrow">
+        <p class="eyebrow reveal">Comparison and design implications</p>
+        <h2 class="headline reveal">Three takeaways.</h2>
+
+        <h3 class="reveal">1. Sensor location is a tradeoff, not a clear winner.</h3>
+        <p class="reveal">Cane sensors move with the hand. Handhelds allow scanning but use a hand. Glasses keep hands free, but head turns can point the sensor away, and a chest-level branch might fall outside the beam. Coverage should be measured across both body height and head direction.</p>
+
+        <h3 class="reveal">2. Warnings need more than a buzzer.</h3>
+        <p class="reveal">Patents already include distance-coded and directional vibration, and products add strength settings and training. Our testing should measure whether the wearer notices and understands the warning in time, how often harmless objects set it off, and whether it gets in the way of listening to surroundings.</p>
+
+        <h3 class="reveal">3. Research with real users exists.</h3>
+        <p class="reveal">A prototype by Bai et al. combined a depth camera, motion sensing, and smartphone object recognition in eyewear. It was tested with 20 visually impaired participants in an office, which is a good example of testing with intended users.<sup><a href="#fn6" id="r6">6</a></sup></p>
+      </div>
+    </section>
+
+    <!-- Experts -->
+    <section class="section" id="experts">
+      <div class="wrap">
+        <div class="narrow" style="padding:0">
+          <p class="eyebrow reveal">Expert involvement</p>
+          <h2 class="headline reveal">What the experts changed.</h2>
+        </div>
+        <div class="list-compare">
+          <div class="item reveal">
+            <div class="name">Dr. Sanjay Mehrotra<small>Northwestern University · optimization and decision-making under uncertainty</small></div>
+            <div>
+              <p>&ldquo;Don't judge the glasses just by how many objects they detect. Track missed obstacles and false alarms separately.&rdquo; Missing a branch directly in someone's path matters more than detecting a wall beside them. He suggested trying different warning distances to find enough reaction time without constant interruptions.</p>
+              <p><b>What this changed:</b> our tests count missed obstacles and false alarms as separate measurements, and warning distance is tested at several settings rather than one fixed value.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">Dr. Joseph Kozminski<small>Lewis University · physics and experimental testing</small></div>
+            <div>
+              <p>Start with a repeatable setup: the same obstacle at measured distances and heights, changing one condition at a time. Test thin branches, fabric, glass, and angled surfaces, and turn the glasses slightly left, right, up, and down, because straight ahead doesn't show what happens when someone looks around while walking.</p>
+              <p><b>What this changed:</b> measured distances and heights with one variable per trial, a target list with thin, soft, transparent, and angled surfaces, and head-turn tests that match the coverage gap we found in the matrix.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">Dr. Pedro Lopes<small>University of Chicago · haptics and human-computer interaction</small></div>
+            <div>
+              <p>Keep vibration patterns simple: left, right, and a more urgent warning as the obstacle gets closer. Check pattern recognition standing still, then walking, before testing navigation. Make the low-battery or sensor-failure signal clearly different from an obstacle warning, so silence isn't mistaken for a clear path.</p>
+              <p><b>What this changed:</b> our design criteria include a separate fault signal, and we will test whether wearers can recognize the patterns before testing walking.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conclusion -->
+    <section class="section alt" id="conclusion">
+      <div class="narrow center">
+        <p class="eyebrow reveal">Conclusion</p>
+        <p class="statement reveal">
+          Prior solutions already detect upper-body obstacles and report distance through vibration or sound.
+          <span class="dim">The hard part that remains is reliable coverage and an understandable warning in a device
+          people can wear comfortably.</span>
+        </p>
+      </div>
+      <div class="narrow" style="margin-top:64px">
+        <p class="reveal">
+          The matrix points to five differences that matter: sensor direction, fault reporting, training, cost, and
+          availability. A lightweight glasses aid is worth building only if it gives clear proximity or direction
+          warnings, covers chest and head hazards during normal head movement, and uses a separate fault signal with a
+          simple way to confirm it is working.
+        </p>
+        <p class="reveal">
+          These are opportunities to test, not claims that the idea is patentable or already better. The recent
+          Lighthouse Tech application and the older iGlasses product make that distinction especially important.
+        </p>
+        <h3 class="reveal">Next step</h3>
+        <p class="reveal">Build a prototype and test it against existing eyewear and cane-based aids, with expert guidance and wearer testing to judge practical usefulness.</p>
+      </div>
+    </section>
+
+    <!-- Notes & references -->
+    <section class="section tight" id="references">
+      <div class="narrow">
+        <h3 style="margin-top:0">Notes</h3>
+        <div class="notes">
+          <ol>
+            <li id="fn1">Baldini, R., &amp; Burlando, F. (2026). <i>Glasses for people with significant visual disabilities</i> (WO2026027941A1). Google Patents. <a href="https://patents.google.com/patent/WO2026027941A1/en">https://patents.google.com/patent/WO2026027941A1/en</a> <a href="#r1">↩</a></li>
+            <li id="fn2">WeWALK. (n.d.). <i>WeWALK Smart Cane 2 user's manual</i>. <a href="https://support.wewalk.io/en/article/wewalk-smart-cane-2-users-manual/">https://support.wewalk.io/en/article/wewalk-smart-cane-2-users-manual/</a> <a href="#r2">↩</a></li>
+            <li id="fn3">Saksham Trust. (n.d.). <i>Overview: What is SmartCane?</i> <a href="https://smartcane.saksham.org/?page_id=8">https://smartcane.saksham.org/?page_id=8</a>; Saksham Trust. (2014). <i>IIT Delhi launches SmartCane to assist visually impaired to detect above-the-knee obstacles</i> [Press release]. <a href="https://smartcane.saksham.org/wp-content/uploads/2014/03/SmartCane-Press-Release-.pdf">https://smartcane.saksham.org/wp-content/uploads/2014/03/SmartCane-Press-Release-.pdf</a> <a href="#r3">↩</a></li>
+            <li id="fn4">GDP Research. (n.d.). <i>Instructions for the Miniguide mobility aid</i>. <a href="https://www.gdp-research.com.au/minig_i.pdf">https://www.gdp-research.com.au/minig_i.pdf</a> <a href="#r4">↩</a></li>
+            <li id="fn5">Caretec. (2011). <i>Ray ultrasonic mobility aid: User manual</i>. <a href="https://www.caretec.at/downloads/eng/Ray_ba_en_0811.pdf">https://www.caretec.at/downloads/eng/Ray_ba_en_0811.pdf</a> <a href="#r5">↩</a></li>
+            <li id="fn6">Bai, J., Liu, Z., Lin, Y., Li, Y., Lian, S., &amp; Liu, D. (2019). <i>Wearable travel aid for environment perception and navigation of visually impaired people</i> [Preprint]. arXiv. <a href="https://doi.org/10.48550/arXiv.1904.13037">https://doi.org/10.48550/arXiv.1904.13037</a> <a href="#r6">↩</a></li>
+          </ol>
+        </div>
+
+        <h3>Patent sources</h3>
+        <ul class="refs">
+          <li>WO1997001320A1. <a href="https://patents.google.com/patent/WO1997001320A1/en">https://patents.google.com/patent/WO1997001320A1/en</a></li>
+          <li>CN105342817A. <a href="https://patents.google.com/patent/CN105342817A/en">https://patents.google.com/patent/CN105342817A/en</a></li>
+          <li>WO2026027941A1. <a href="https://patents.google.com/patent/WO2026027941A1/en">https://patents.google.com/patent/WO2026027941A1/en</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Ted Yuan · Neuqua Valley High School</span>
+      <a href="index.html">Back to About</a>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
