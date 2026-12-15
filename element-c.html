@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Element C · Ted Yuan</title>
+  <meta name="description" content="Element C: presentation and justification of solution requirements for upper-body obstacle warning glasses.">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html">Ted Yuan</a>
+      <ul>
+        <li><a class="link" href="index.html">About</a></li>
+        <li><a class="link" href="element-a.html">Element A</a></li>
+        <li><a class="link" href="element-b.html">Element B</a></li>
+        <li><a class="link" href="element-c.html" aria-current="page">Element C</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="subnav">
+    <div class="wrap">
+      <span class="title">Element C</span>
+      <ul>
+        <li><a href="#paper">Paper</a></li>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#requirements">Requirements</a></li>
+        <li><a href="#constraints">Constraints</a></li>
+        <li><a href="#conclusion">Conclusion</a></li>
+        <li><a href="#references">References</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="el-hero">
+      <div class="wrap">
+        <p class="eyebrow reveal">Element C · Solution Requirements</p>
+        <h1 class="display reveal">What the glasses<br>must do.</h1>
+        <p class="sub reveal">Team Ranjan, Yuan, Algundi</p>
+      </div>
+    </section>
+
+    <!-- Full paper viewer -->
+    <section id="paper" style="padding-bottom:100px">
+      <div class="wrap">
+        <div class="pdf-frame reveal" style="margin-top:0">
+          <iframe src="element-c.pdf#navpanes=0&amp;view=FitH" title="Element C paper (PDF)"></iframe>
+        </div>
+        <div class="cta-row reveal">
+          <a href="element-c.pdf" target="_blank" rel="noopener">Open in new tab</a>
+          <a href="element-c.pdf" download>Download PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview -->
+    <section class="section alt" id="overview">
+      <div class="wrap">
+        <div class="narrow" style="padding:0">
+          <p class="eyebrow reveal">Problem statement</p>
+          <p class="statement reveal">
+            Blind and legally blind pedestrians who use a cane or guide dog still hit obstacles between waist and head
+            height that a ground-level cane sweep misses.
+            <span class="dim">They need a warning at least about 2 m (about 1.5 s at walking speed) before contact, indoors and outdoors.</span>
+          </p>
+        </div>
+        <div class="stats">
+          <div class="stat reveal"><b>12</b><span>requirements, ordered from highest to lowest priority</span></div>
+          <div class="stat reveal"><b>2.0 m</b><span>minimum warning distance before contact</span></div>
+          <div class="stat reveal"><b>80 g</b><span>maximum head-worn mass</span></div>
+        </div>
+        <div class="narrow" style="padding:0;margin-top:80px">
+          <h3 class="reveal">Primary stakeholders</h3>
+          <p class="reveal">
+            Primary users are blind and legally blind adults, whose needs guide warning clarity, comfort, and
+            accessible controls. Buyers, including wearers, families, and funding organizations, shape cost and
+            maintenance needs. Mobility professionals should review safe use, while sellers and manufacturers inform
+            repairability and production.
+          </p>
+          <p class="reveal" style="color:var(--muted)">
+            Requirements draw on our team survey, prior-solution research, and manufacturer manuals. Specific numerical
+            targets are proposed and still awaiting approval.<sup><a href="#fn1" id="r1">1</a></sup>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Requirements -->
+    <section class="section" id="requirements">
+      <div class="wrap">
+        <div class="narrow" style="padding:0">
+          <p class="eyebrow reveal">Specifications and rationale</p>
+          <h2 class="headline reveal">Twelve requirements.</h2>
+          <p class="body-lg reveal">
+            Each specification is measurable, and each rationale says where the target came from and what still has
+            to be checked with users.
+          </p>
+        </div>
+        <div class="list-compare">
+          <div class="item reveal">
+            <div class="name">1. Secondary, hands-free aid<small>Highest priority</small></div>
+            <div>
+              <p><b>Specification:</b> hands-free operation without covering the ears or interfering with a cane sweep or guide-dog handle. The glasses remain a secondary mobility aid.</p>
+              <p><b>Rationale:</b> existing manuals require continued use of a cane or guide dog, so added warnings must preserve those protections.<sup><a href="#fn2" id="r2">2</a></sup></p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">2. Warning distance and speed<small>Detection performance</small></div>
+            <div>
+              <p><b>Specification:</b> warn at least 2.0 m before contact in at least 19 of 20 approaches per test condition, with no more than 0.20 s between detection and feedback. Tested at 0.8 and 1.3 m/s.</p>
+              <p><b>Rationale:</b> at 1.3 m/s, 2.0 m gives about 1.54 s before contact. Actual response needs must be checked with users.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">3. Coverage zone<small>Detection performance</small></div>
+            <div>
+              <p><b>Specification:</b> cover a 0.60 m-wide path from mid-chest to 0.10 m above the head. Test with a 0.30 m square panel and a 25 mm branch at left, center, and right, plus fabric, dark and transparent panels, a 30&deg; angled panel, head turns of &plusmn;15&deg;, and tilt of &plusmn;10&deg;.</p>
+              <p><b>Rationale:</b> material, surface angle, and head position change coverage. Each condition is reported separately so an average cannot hide a blind spot.<sup><a href="#fn3" id="r3">3</a></sup></p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">4. False warnings<small>Detection performance</small></div>
+            <div>
+              <p><b>Specification:</b> no more than one false warning in each of three 10-minute clear-path trials. Objects outside the travel path count as non-hazards.</p>
+              <p><b>Rationale:</b> frequent unnecessary warnings distract the wearer. This team-set limit is evaluated separately from missed obstacles.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">5. Tactile alerts<small>Feedback</small></div>
+            <div>
+              <p><b>Specification:</b> tactile warnings with a distinguishable urgent signal at 1.0 m or less. After 10 minutes of instruction, each pilot user identifies at least 18 of 20 alerts correctly. Audio is optional.</p>
+              <p><b>Rationale:</b> directional vibration received 27 of 38 survey selections, and vibration plus audio received 23. Preference does not prove recognition accuracy.<sup><a href="#fn4" id="r4">4</a></sup></p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">6. Status and fault alerts<small>Safety</small></div>
+            <div>
+              <p><b>Specification:</b> startup readiness within 10 s, a separate fault alert within 2 s of a detected sensor or actuator fault, and a low-battery warning at least 15 minutes before controlled shutdown.</p>
+              <p><b>Rationale:</b> a failed device must not feel like a clear path. Manual checks remain necessary because automatic checks cannot catch every failure.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">7. Weight and fit<small>Comfort</small></div>
+            <div>
+              <p><b>Specification:</b> head-worn mass of 80 g or less. Over a 30-minute trial, frame movement stays within 10 mm, and at least four of five users rate discomfort 2 or below on a 0&ndash;10 scale.</p>
+              <p><b>Rationale:</b> stable fit supports consistent sensing, and low discomfort supports regular use. Adjustable frames already appear in prior solutions.<sup><a href="#fn5" id="r5">5</a></sup></p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">8. Non-visual controls<small>Usability</small></div>
+            <div>
+              <p><b>Specification:</b> at least four of five pilot users can power on, check readiness and battery, and adjust alert strength within two minutes after training. Enclosed wiring, no more than three control locations, and a matte neutral finish.</p>
+              <p><b>Rationale:</b> controls must work without sight, and a simple exterior reduces snags. Appearance and control preferences remain subject to user review.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">9. Battery life<small>Power</small></div>
+            <div>
+              <p><b>Specification:</b> at least four hours with continuous sensing and five seconds of warning output per minute. Recharge within three hours, with charging status available without sight.</p>
+              <p><b>Rationale:</b> supports several trips between charges while limiting battery weight. Comparable eyewear already uses rechargeable batteries and accessible status signals.<sup><a href="#fn6" id="r6">6</a></sup></p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">10. Cost<small>Budget</small></div>
+            <div>
+              <p><b>Specification:</b> prototype parts, enclosure, charger, shipping, and tax total no more than US$200. A consumer version has a preliminary retail goal of US$300 or less.</p>
+              <p><b>Rationale:</b> these are proposed limits, not approved funding or a confirmed price. Supplier quotes must establish feasibility; the survey did not measure willingness to pay.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">11. Operating conditions<small>Environment and safety</small></div>
+            <div>
+              <p><b>Specification:</b> sensing performance shown in dry conditions at 10&ndash;35 &deg;C, 20&ndash;80% relative humidity without condensation, and 100&ndash;10,000 lux. Enclosed wiring, smooth skin-contact surfaces, and a protected commercial battery with a compatible charger.</p>
+              <p><b>Rationale:</b> defined conditions make performance testable. The first prototype does not claim rain, snow, full-sun, or drop-off protection.</p>
+            </div>
+          </div>
+          <div class="item reveal">
+            <div class="name">12. Durability and repair<small>Lowest priority</small></div>
+            <div>
+              <p><b>Specification:</b> functional after three 1.0 m drops onto plywood and 100 power cycles. Sensors inspectable and cleanable weekly; battery or sensor replaceable within 15 minutes with common tools. Two-year service-life goal, with proper recycling of batteries and electronics.</p>
+              <p><b>Rationale:</b> repairable construction reduces cost and waste. Short tests screen early failures but cannot prove two-year life. Replaceable eyewear modules are a relevant precedent.<sup><a href="#fn5" id="r5b">5</a></sup></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Constraints -->
+    <section class="section alt" id="constraints">
+      <div class="narrow">
+        <p class="eyebrow reveal">Design constraints</p>
+        <h2 class="headline reveal">The limits we design inside.</h2>
+        <p class="body-lg reveal">
+          The prototype must fit the proposed US$200 parts budget and 80 g head-worn limit while running at least four
+          hours. Initial testing is limited to dry conditions within the stated temperature, humidity, and lighting
+          ranges, and the glasses must work alongside a cane or guide dog.
+        </p>
+      </div>
+    </section>
+
+    <!-- Conclusion -->
+    <section class="section" id="conclusion">
+      <div class="narrow center">
+        <p class="eyebrow reveal">Conclusion</p>
+        <p class="statement reveal">
+          Unlike handheld detectors, the glasses leave both hands free.
+          <span class="dim">Unlike cane-mounted sensors, their direction does not depend on the cane sweep, though head
+          turns create a different coverage problem.</span>
+        </p>
+      </div>
+      <div class="narrow" style="margin-top:64px">
+        <p class="reveal">
+          iGlasses already gives vibration-based upper-body warnings. Our intended improvement is more dependable
+          chest-to-head coverage, clearer alerts, and distinct fault warnings in a lower-cost design. Testing must
+          establish those benefits before the glasses can be called better than existing solutions.<sup><a href="#fn7" id="r7">7</a></sup>
+        </p>
+      </div>
+    </section>
+
+    <!-- Notes & references -->
+    <section class="section tight" id="references">
+      <div class="narrow">
+        <h3 style="margin-top:0">Notes</h3>
+        <div class="notes">
+          <ol>
+            <li id="fn1">Ranjan, I., Yuan, T., &amp; Algundi, A. (2026a). <i>Element A: Problem identification and justification</i> [Unpublished class report and survey summary]. <a href="#r1">↩</a></li>
+            <li id="fn2">GDP Research. (n.d.). <i>Instructions for the Miniguide mobility aid</i> (pp. 1&ndash;2). <a href="https://www.gdp-research.com.au/minig_i.pdf">https://www.gdp-research.com.au/minig_i.pdf</a> <a href="#r2">↩</a></li>
+            <li id="fn3">He, L. (2016). <i>Obstacle-avoidance glasses for blind people</i> (CN105342817A). <a href="https://patents.google.com/patent/CN105342817A/en">https://patents.google.com/patent/CN105342817A/en</a> <a href="#r3">↩</a></li>
+            <li id="fn4">Ranjan, I., Yuan, T., &amp; Algundi, A. (2026a). <i>Element A: Problem identification and justification</i>, Figure 4. <a href="#r4">↩</a></li>
+            <li id="fn5">Baldini, R., &amp; Burlando, F. (2026). <i>Glasses for people with significant visual disabilities</i> (WO2026027941A1). <a href="https://patents.google.com/patent/WO2026027941A1/en">https://patents.google.com/patent/WO2026027941A1/en</a> <a href="#r5">↩</a></li>
+            <li id="fn6">Royal National Institute of Blind People, &amp; AmbuTech. (2011). <i>iGlasses ultrasonic mobility aid: User manual</i> (pp. 1&ndash;3). <a href="https://www.rehabmart.com/pdfs/ambutech_iglasses.pdf">https://www.rehabmart.com/pdfs/ambutech_iglasses.pdf</a> <a href="#r6">↩</a></li>
+            <li id="fn7">Ranjan, I., Yuan, T., &amp; Algundi, A. (2026b). <i>Element B: Identification and analysis of prior solutions</i> [Unpublished class report], Commercial product comparison. <a href="#r7">↩</a></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Ted Yuan · Neuqua Valley High School</span>
+      <a href="index.html">Back to About</a>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
